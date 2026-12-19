@@ -1,19 +1,19 @@
 {
-    "##": "Generated for v2.6.3 by deploy/packaging/render.mjs; edit deploy/packaging/amdl.json.tmpl in AMDL-Web/apple-music-downloader instead.",
-    "version": "2.6.3",
+    "##": "Generated for v2.6.4 by deploy/packaging/render.mjs; edit deploy/packaging/amdl.json.tmpl in AMDL-Web/apple-music-downloader instead.",
+    "version": "2.6.4",
     "description": "Apple Music downloader: CLI, MCP server and local backend",
     "homepage": "https://github.com/AMDL-Web/apple-music-downloader",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AMDL-Web/apple-music-downloader/releases/download/v2.6.3/amdl_v2.6.3_windows_amd64.zip",
-            "hash": "479e132a88c74ac9639efb873b111020050507fa7e55a9fead7ff470b98ad163",
-            "extract_dir": "amdl_v2.6.3_windows_amd64"
+            "url": "https://github.com/AMDL-Web/apple-music-downloader/releases/download/v2.6.4/amdl_v2.6.4_windows_amd64.zip",
+            "hash": "6177f02d0954485840d232f3dabdc578aaba606cd546afd24648fe19901dc89b",
+            "extract_dir": "amdl_v2.6.4_windows_amd64"
         },
         "arm64": {
-            "url": "https://github.com/AMDL-Web/apple-music-downloader/releases/download/v2.6.3/amdl_v2.6.3_windows_arm64.zip",
-            "hash": "427572f2941abb92add00859fbcf62fa667bbbdbcd2b186d42a96bedebdc433f",
-            "extract_dir": "amdl_v2.6.3_windows_arm64"
+            "url": "https://github.com/AMDL-Web/apple-music-downloader/releases/download/v2.6.4/amdl_v2.6.4_windows_arm64.zip",
+            "hash": "6022aed6d48f98ee6bbac43a4c5dbc5cf0f705767dbdc411f4a1f315b4947c17",
+            "extract_dir": "amdl_v2.6.4_windows_arm64"
         }
     },
     "bin": "amdl.exe",
